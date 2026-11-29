@@ -41,7 +41,6 @@ A browser-based collection of web development utilities. All processing runs loc
 | Diff Checker | Side-by-side line and word comparison, change highlighting |
 | Case and Text Converter | Case conversion, sorting, deduplication, reversal and statistics |
 | Lorem Ipsum Generator | Paragraph, sentence and word generation |
-| Markdown Editor | Live preview, GFM, formatting toolbar, mathematical expressions, Mermaid diagrams, syntax highlighting, HTML/Markdown export |
 | Regex Tester | Match highlighting, capture groups, flags and replacement preview |
 
 ### Formatters and Minifiers
@@ -67,15 +66,14 @@ A browser-based collection of web development utilities. All processing runs loc
 - HTML5 and CSS3
 - Vanilla JavaScript with ES modules
 - Browser APIs: Web Crypto, Clipboard, localStorage and TextEncoder
-- Vendored libraries for formatting, minification and Markdown processing
+- Vendored libraries for formatting and minification
 
 ## Project Structure
 
 ```text
-web-dev-util/
+./
 ├── index.html
 ├── README.md
-├── vendor-downloads.md
 ├── css/
 │   └── style.css
 ├── js/
@@ -93,12 +91,7 @@ web-dev-util/
     ├── js-beautify/
     ├── terser/
     ├── csso/
-    ├── html-minifier-terser/
-    ├── marked/
-    ├── dompurify/
-    ├── katex/
-    ├── mermaid/
-    └── highlightjs/
+    └── html-minifier-terser/
 ```
 
 ## Architecture
@@ -115,8 +108,9 @@ web-dev-util/
 
 The project uses ES modules and must be served over HTTP or HTTPS.
 
+Run the following command from the project root:
+
 ```bash
-cd web-dev-util
 python -m http.server 8000
 ```
 
@@ -130,7 +124,7 @@ The project can also be deployed directly to GitHub Pages.
 
 ## Vendor Dependencies
 
-Nine third-party libraries are included in `vendor/`. They are required only by the relevant formatting, minification and Markdown tools. Other tools work independently of these libraries.
+Four third-party libraries are included in `vendor/`. They are required only by the relevant formatting and minification tools. Other tools work independently of these libraries.
 
 | Library | Version | License | Purpose |
 |---|---:|---|---|
@@ -138,15 +132,8 @@ Nine third-party libraries are included in `vendor/`. They are required only by 
 | terser | 5.51.2 | BSD-2-Clause | JavaScript minification |
 | csso | 5.0.5 | MIT | CSS minification |
 | html-minifier-terser | 7.2.0 | MIT | HTML minification |
-| marked | 18.2.0 | MIT | Markdown parsing |
-| DOMPurify | 3.4.17 | MPL-2.0 / Apache-2.0 | HTML sanitization |
-| KaTeX | Verify installed version | Verify license | Mathematical expression rendering |
-| Mermaid | Verify installed version | Verify license | Diagram rendering |
-| Highlight.js | Verify installed version | Verify license | Code syntax highlighting |
 
 Dependencies are stored locally, pinned to exact versions and loaded on demand. Missing libraries affect only the tools that require them.
-
-Download commands, file paths, SHA-256 checksums, license files and update instructions are maintained in [`vendor-downloads.md`](vendor-downloads.md).
 
 ## Limitations
 
@@ -165,9 +152,7 @@ Download commands, file paths, SHA-256 checksums, license files and update instr
 - Diff comparison is limited to approximately four million line or word pairs.
 - XML formatting checks well-formedness only. It does not validate DTDs or schemas or resolve entities.
 - XML mixed content may be reformatted onto separate lines.
-- Markdown preview sanitizes raw HTML, removing scripts and event handlers.
-- Downloaded Markdown HTML embeds its stylesheets and font assets for standalone viewing.
-- Formatting, minification and Markdown tools require their corresponding files in `vendor/`.
+- Formatting and minification tools require their corresponding files in `vendor/`.
 
 ## Planned Additions
 

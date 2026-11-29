@@ -1,3 +1,4 @@
+
 import * as storage from "./storage.js";
 import { initUI } from "./ui.js";
 import * as dashboard from "./components/dashboard.js";
@@ -26,7 +27,6 @@ import * as htmlFormat from "./components/html-format.js";
 import * as cssFormat from "./components/css-format.js";
 import * as jsFormat from "./components/js-format.js";
 import * as xmlFormat from "./components/xml-format.js";
-import * as markdown from "./components/markdown.js";
 
 const registry = [
   { id: "dashboard", title: "Dashboard", group: "", summary: "", component: dashboard },
@@ -49,7 +49,6 @@ const registry = [
   { id: "diff", title: "Diff checker", group: "Text and code", summary: "Line and word diff", component: diff },
   { id: "text-case", title: "Case and text converter", group: "Text and code", summary: "Case styles, line operations, statistics", component: textCase },
   { id: "lorem", title: "Lorem ipsum generator", group: "Text and code", summary: "Paragraphs, sentences, words", component: lorem },
-  { id: "markdown", title: "Markdown editor", group: "Text and code", summary: "Live sanitized preview, toolbar, export", component: markdown },
   { id: "timestamp", title: "Timestamp converter", group: "Converters", summary: "Unix time, ISO 8601, time zones", component: timestamp },
   { id: "image-data-uri", title: "Image to data URI", group: "Converters", summary: "Encode image files, WebP and JPEG re-encoding", component: imageDataUri },
   { id: "html-format", title: "HTML formatter and minifier", group: "Formatters and minifiers", summary: "Beautify or minify HTML", component: htmlFormat },
