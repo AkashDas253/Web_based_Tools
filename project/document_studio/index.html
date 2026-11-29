@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Document Studio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#app-main">Skip to content</a>
+
+<header class="app-header">
+  <button id="btn-menu" class="btn icon-btn" aria-label="Toggle menu" aria-controls="app-nav">&#9776;</button>
+  <a href="#" class="app-title">Document Studio</a>
+  <div class="header-actions">
+    <button id="btn-export" class="btn" type="button">Export</button>
+    <button id="btn-import" class="btn" type="button">Import</button>
+    <input id="input-import" type="file" accept="application/json" hidden />
+    <button id="btn-clear" class="btn" type="button">Clear</button>
+    <button id="btn-theme" class="btn icon-btn" type="button" aria-label="Toggle theme">&#9788;</button>
+  </div>
+</header>
+
+<div class="app-body">
+  <nav id="app-nav" class="app-nav" aria-label="Tools"></nav>
+  <main id="app-main" class="app-main" tabindex="-1"></main>
+</div>
+
+<div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+<script type="module">
+  import { initApp } from './js/ui.js';
+  initApp();
+</script>
+</body>
+</html>
