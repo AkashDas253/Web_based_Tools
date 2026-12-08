@@ -46,6 +46,16 @@
               "path": "project/financial_calculator_tool"
             },
             {
+              "name": "Finance & Economics Utilities",
+              "description": "Browser-based suite of finance and economics calculators covering investments, loans, taxes, budgeting, retirement, and financial planning.",
+              "path": "project/finance_and_economics_utilities"
+            },
+            {
+              "name": "Document Studio",
+              "description": "Browser-based document creation and editing tool for creating, formatting, and managing documents.",
+              "path": "project/document_studio"
+            },
+            {
               "name": "Real Time World Clock",
               "description": "Multi-timezone dashboard with live updates.",
               "path": "project/real_time_world_clock"
