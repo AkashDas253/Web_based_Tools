@@ -1,0 +1,21 @@
+{
+  "region": "jp",
+  "asOf": "2026-11-30",
+  "currency": "JPY",
+  "baseYear": 2015,
+  "index": {
+    "2015": 100.0,
+    "2016": 101.0,
+    "2017": 102.01,
+    "2018": 103.03,
+    "2019": 104.06,
+    "2020": 105.1,
+    "2021": 106.15,
+    "2022": 107.21,
+    "2023": 108.29,
+    "2024": 109.37,
+    "2025": 110.46,
+    "2026": 111.57
+  },
+  "note": "Illustrative, compounded at an approximate average Japan CPI inflation rate (historically low/near-zero in many years). Not an official e-Stat series. Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

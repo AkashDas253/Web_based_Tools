@@ -1,0 +1,8 @@
+{
+  "region": "in",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "shortTermRatePct": 20,
+  "longTermRatePct": 12.5,
+  "note": "Rates shown are for listed equity (STCG/LTCG); other asset classes (debt, property) have different rates. Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

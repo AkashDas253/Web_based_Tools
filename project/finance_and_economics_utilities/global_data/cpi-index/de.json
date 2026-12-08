@@ -1,0 +1,21 @@
+{
+  "region": "de",
+  "asOf": "2026-11-30",
+  "currency": "EUR",
+  "baseYear": 2015,
+  "index": {
+    "2015": 100.0,
+    "2016": 102.2,
+    "2017": 104.45,
+    "2018": 106.75,
+    "2019": 109.09,
+    "2020": 111.49,
+    "2021": 113.95,
+    "2022": 116.45,
+    "2023": 119.02,
+    "2024": 121.63,
+    "2025": 124.31,
+    "2026": 127.05
+  },
+  "note": "Illustrative, compounded at an approximate average Germany CPI inflation rate. Not an official Destatis series. Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

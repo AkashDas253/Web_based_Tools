@@ -1,0 +1,38 @@
+{
+  "region": "in",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "INR",
+  "filingStatus": "individual, new tax regime",
+  "source": "Union Budget 2025 new regime slabs, widely reported \u2014 verify official notification; a Section 87A rebate can reduce tax to nil up to Rs 12,00,000, not reflected in this bracket table",
+  "brackets": [
+    {
+      "upTo": 400000,
+      "rate": 0
+    },
+    {
+      "upTo": 800000,
+      "rate": 5
+    },
+    {
+      "upTo": 1200000,
+      "rate": 10
+    },
+    {
+      "upTo": 1600000,
+      "rate": 15
+    },
+    {
+      "upTo": 2000000,
+      "rate": 20
+    },
+    {
+      "upTo": 2400000,
+      "rate": 25
+    },
+    {
+      "upTo": null,
+      "rate": 30
+    }
+  ]
+}

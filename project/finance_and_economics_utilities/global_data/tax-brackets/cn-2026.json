@@ -1,0 +1,38 @@
+{
+  "region": "cn",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "CNY",
+  "filingStatus": "individual, comprehensive annual income",
+  "source": "China IIT comprehensive income table (stable since 2019 reform) \u2014 verify current year figures",
+  "brackets": [
+    {
+      "upTo": 36000,
+      "rate": 3
+    },
+    {
+      "upTo": 144000,
+      "rate": 10
+    },
+    {
+      "upTo": 300000,
+      "rate": 20
+    },
+    {
+      "upTo": 420000,
+      "rate": 25
+    },
+    {
+      "upTo": 660000,
+      "rate": 30
+    },
+    {
+      "upTo": 960000,
+      "rate": 35
+    },
+    {
+      "upTo": null,
+      "rate": 45
+    }
+  ]
+}

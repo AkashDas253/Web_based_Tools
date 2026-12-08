@@ -1,0 +1,14 @@
+{
+  "asOf": "2026-11-30",
+  "baseCurrency": "USD",
+  "ratesPerUsd": {
+    "usd": 1.0,
+    "gbp": 0.79,
+    "inr": 88.0,
+    "cny": 7.1,
+    "jpy": 154.0,
+    "krw": 1420.0,
+    "eur": 0.92
+  },
+  "note": "A static, manually-entered snapshot for offline starting values \u2014 not a live feed. Exchange rates move constantly; verify current rates before using this for anything real. A future batch may add an optional live-fetch mode using a user-supplied API key."
+}

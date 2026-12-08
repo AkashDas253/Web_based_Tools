@@ -1,0 +1,42 @@
+{
+  "region": "kr",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "KRW",
+  "filingStatus": "individual",
+  "source": "Korea National Tax Service brackets, approximate \u2014 verify current year",
+  "brackets": [
+    {
+      "upTo": 14000000,
+      "rate": 6
+    },
+    {
+      "upTo": 50000000,
+      "rate": 15
+    },
+    {
+      "upTo": 88000000,
+      "rate": 24
+    },
+    {
+      "upTo": 150000000,
+      "rate": 35
+    },
+    {
+      "upTo": 300000000,
+      "rate": 38
+    },
+    {
+      "upTo": 500000000,
+      "rate": 40
+    },
+    {
+      "upTo": 1000000000,
+      "rate": 42
+    },
+    {
+      "upTo": null,
+      "rate": 45
+    }
+  ]
+}

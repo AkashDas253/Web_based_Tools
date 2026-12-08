@@ -1,0 +1,8 @@
+{
+  "region": "us",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "shortTermRatePct": null,
+  "longTermRatePct": 15,
+  "note": "Short-term gains are taxed as ordinary income (see the Income Tax Bracket Calculator); long-term rate shown is the common middle tier (0/15/20% tiered by income). Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

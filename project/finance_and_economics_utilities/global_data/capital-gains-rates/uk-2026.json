@@ -1,0 +1,8 @@
+{
+  "region": "uk",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "shortTermRatePct": 24,
+  "longTermRatePct": 24,
+  "note": "UK Capital Gains Tax does not distinguish short-term vs long-term; rate shown is the higher-rate band (18% at the basic-rate band). Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

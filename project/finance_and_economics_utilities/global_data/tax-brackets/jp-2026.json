@@ -1,0 +1,38 @@
+{
+  "region": "jp",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "JPY",
+  "filingStatus": "individual, national income tax only (excludes ~10% local inhabitant tax)",
+  "source": "Japan National Tax Agency brackets, approximate \u2014 verify current year",
+  "brackets": [
+    {
+      "upTo": 1950000,
+      "rate": 5
+    },
+    {
+      "upTo": 3300000,
+      "rate": 10
+    },
+    {
+      "upTo": 6950000,
+      "rate": 20
+    },
+    {
+      "upTo": 9000000,
+      "rate": 23
+    },
+    {
+      "upTo": 18000000,
+      "rate": 33
+    },
+    {
+      "upTo": 40000000,
+      "rate": 40
+    },
+    {
+      "upTo": null,
+      "rate": 45
+    }
+  ]
+}

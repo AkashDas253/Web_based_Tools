@@ -1,0 +1,30 @@
+{
+  "region": "de",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "EUR",
+  "filingStatus": "individual, simplified step approximation of a continuous progressive formula",
+  "source": "Approximate step representation of the German Einkommensteuer formula \u2014 Germany's real formula is continuous, not bracketed; verify with official tables",
+  "brackets": [
+    {
+      "upTo": 11784,
+      "rate": 0
+    },
+    {
+      "upTo": 17005,
+      "rate": 14
+    },
+    {
+      "upTo": 66760,
+      "rate": 24
+    },
+    {
+      "upTo": 277825,
+      "rate": 42
+    },
+    {
+      "upTo": null,
+      "rate": 45
+    }
+  ]
+}

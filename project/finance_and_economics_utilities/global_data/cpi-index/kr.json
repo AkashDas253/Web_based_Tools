@@ -1,0 +1,21 @@
+{
+  "region": "kr",
+  "asOf": "2026-11-30",
+  "currency": "KRW",
+  "baseYear": 2015,
+  "index": {
+    "2015": 100.0,
+    "2016": 102.3,
+    "2017": 104.65,
+    "2018": 107.06,
+    "2019": 109.52,
+    "2020": 112.04,
+    "2021": 114.62,
+    "2022": 117.25,
+    "2023": 119.95,
+    "2024": 122.71,
+    "2025": 125.53,
+    "2026": 128.42
+  },
+  "note": "Illustrative, compounded at an approximate average South Korea CPI inflation rate. Not an official KOSIS series. Approximate reference point \u2014 verify before relying on it, and edit freely."
+}

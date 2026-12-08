@@ -1,0 +1,30 @@
+{
+  "region": "fr",
+  "year": 2026,
+  "asOf": "2026-11-30",
+  "currency": "EUR",
+  "filingStatus": "individual (per part of the quotient familial)",
+  "source": "French bar\u00e8me progressif, recent known thresholds \u2014 verify current year inflation adjustment",
+  "brackets": [
+    {
+      "upTo": 11294,
+      "rate": 0
+    },
+    {
+      "upTo": 28797,
+      "rate": 11
+    },
+    {
+      "upTo": 82341,
+      "rate": 30
+    },
+    {
+      "upTo": 177106,
+      "rate": 41
+    },
+    {
+      "upTo": null,
+      "rate": 45
+    }
+  ]
+}
