@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Date &amp; Time Utilities</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <button id="menu-toggle" class="btn btn-icon menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <h1 id="app-title">Date &amp; Time Utilities</h1>
+      <button id="theme-toggle" class="btn btn-secondary theme-toggle" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <div class="app-body">
+      <nav id="nav-panel" class="nav-panel" aria-label="Tools">
+        <ul id="nav-list" class="nav-list"></ul>
+        <div class="nav-actions">
+          <button id="export-btn" class="btn btn-secondary">Export data</button>
+          <button id="import-btn" class="btn btn-secondary">Import data</button>
+          <input id="import-input" type="file" accept="application/json" hidden />
+          <button id="clear-btn" class="btn btn-danger">Clear data</button>
+        </div>
+      </nav>
+
+      <main id="main" class="main-content" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module">
+    import { initUI } from "./js/ui.js";
+    initUI();
+  </script>
+</body>
+</html>
