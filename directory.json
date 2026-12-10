@@ -7,103 +7,99 @@
       "subcategories": [
         {
           "id": "games",
-          "title": "Games & Simulations",
+          "title": "Games & Entertainment",
           "items": [
             {
-              "name": "Catch the Ball Game",
+              "name": "Catch the Ball",
               "description": "Arcade-style browser catching game built with HTML5 Canvas.",
-              "path": "project/catch_the_ball"
+              "path": "./project/catch_the_ball/"
             },
             {
               "name": "Swipe Snake",
               "description": "Classic mobile-friendly snake game with gesture controls.",
-              "path": "project/swipe_snake"
+              "path": "./project/swipe_snake/"
             },
             {
               "name": "Tetris",
               "description": "Classic browser-based Tetris game with keyboard and touch controls, scoring, levels and responsive gameplay.",
-              "path": "project/tetris"
+              "path": "./project/tetris/"
             },
             {
               "name": "Minesweeper",
               "description": "Classic browser-based mine-clearing puzzle with multiple difficulty levels, first-click safety, flagging, timer, best times and responsive controls.",
-              "path": "project/minesweeper"
+              "path": "./project/minesweeper/"
+            },
+            {
+              "name": "Shape Shifter",
+              "description": "Dynamic CSS shape and property generator.",
+              "path": "./project/shape_shifter/"
             }
           ]
         },
         {
           "id": "utilities",
-          "title": "Utilities & Tools",
+          "title": "Standalone Utilities",
           "items": [
             {
               "name": "Weather App",
               "description": "Real-time forecast checker using external APIs.",
-              "path": "project/weather_app"
-            },
-            {
-              "name": "Financial Calculator Tool",
-              "description": "Modular suite for compound interest, loans, and budgeting.",
-              "path": "project/financial_calculator_tool"
-            },
-            {
-              "name": "Finance & Economics Utilities",
-              "description": "Browser-based suite of finance and economics calculators covering investments, loans, taxes, budgeting, retirement, and financial planning.",
-              "path": "project/finance_and_economics_utilities"
-            },
-            {
-              "name": "Document Studio",
-              "description": "Browser-based document creation and editing tool for creating, formatting, and managing documents.",
-              "path": "project/document_studio"
+              "path": "./project/weather_app/"
             },
             {
               "name": "Real Time World Clock",
               "description": "Multi-timezone dashboard with live updates.",
-              "path": "project/real_time_world_clock"
+              "path": "./project/real_time_world_clock/"
             },
             {
               "name": "Pixel Art Maker",
               "description": "Grid-based drawing application with color pickers and export tools.",
-              "path": "project/pixel_art_maker"
-            },
-            {
-              "name": "Markdown Viewer",
-              "description": "Live markdown rendering environment with preview support.",
-              "path": "project/markdown_viewer"
-            },
-            {
-              "name": "Shape Shifter",
-              "description": "Dynamic CSS shape and property generator.",
-              "path": "project/shape_shifter"
+              "path": "./project/pixel_art_maker/"
             },
             {
               "name": "Audio Synthesizer",
               "description": "Web Audio API interface for sound wave manipulation.",
-              "path": "project/audio_synthesizer"
+              "path": "./project/audio_synthesizer/"
             },
             {
               "name": "Kanban Board",
               "description": "Drag-and-drop task management board using local storage.",
-              "path": "project/kanban_board"
+              "path": "./project/kanban_board/"
             },
             {
               "name": "Pomodoro Timer",
               "description": "Productivity timer with customizable work/break intervals.",
-              "path": "project/pomodoro_timer"
+              "path": "./project/pomodoro_timer/"
             },
             {
               "name": "Password Security Utility",
               "description": "Cryptographic password & passphrase generator with entropy auditing and zero-knowledge breach checking.",
-              "path": "project/password_security_utility"
+              "path": "./project/password_security_utility/"
+            }
+          ]
+        },
+        {
+          "id": "utility_collections",
+          "title": "Utility Colection",
+          "items": [
+            {
+              "name": "Date and Time Utilities",
+              "description": "Collection of date and time related browser utilities.",
+              "path": "./project/date_and_time_utilities/"
+            },
+            {
+              "name": "Finance and Economics utilities",
+              "description": "Browser-based collection of finance and economics calculators and utilities.",
+              "path": "./project/finance_and_economics_utilities/"
             },
             {
               "name": "QR Code Studio",
               "description": "Browser-based QR code and barcode generator, scanner, batch processor and local history manager.",
-              "path": "project/qr_code_studio"
+              "path": "./project/qr_code_studio/"
             },
             {
               "name": "Web Development Utilities",
-              "description": "Browser-based collection of web development tools for color, CSS, data encoding, text processing, code formatting, and conversion, with local processing and no external requests.",
-              "path": "project/web_development_utilities"
+              "description": "Browser-based collection of web development tools for color, CSS, data encoding, text processing, code formatting and conversion.",
+              "path": "./project/web_development_utilities/"
             }
           ]
         }
