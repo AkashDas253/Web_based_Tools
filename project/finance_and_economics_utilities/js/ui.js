@@ -23,9 +23,11 @@ function renderSidebar(registry) {
   sidebar.appendChild(home);
 
   for (const [group, tools] of groupedRegistry(registry)) {
-    const heading = document.createElement("h3");
-    heading.textContent = group;
-    sidebar.appendChild(heading);
+    const details = document.createElement("details");
+    details.className = "nav-group";
+    const summary = document.createElement("summary");
+    summary.textContent = group;
+    details.appendChild(summary);
     const ul = document.createElement("ul");
     for (const tool of tools) {
       const li = document.createElement("li");
@@ -36,7 +38,8 @@ function renderSidebar(registry) {
       li.appendChild(a);
       ul.appendChild(li);
     }
-    sidebar.appendChild(ul);
+    details.appendChild(ul);
+    sidebar.appendChild(details);
   }
 }
 
@@ -46,6 +49,11 @@ function updateActiveLink(toolId) {
     if (isActive) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
+  if (toolId) {
+    document.querySelectorAll("#sidebar details").forEach((details) => {
+      if (details.querySelector(`a[data-tool-id="${toolId}"]`)) details.open = true;
+    });
+  }
 }
 
 async function unmountCurrent() {

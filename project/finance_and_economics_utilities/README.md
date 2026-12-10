@@ -10,8 +10,8 @@ The application works as a static website and requires no backend.
 
 ## Features
 
-- 42 tools across 9 categories
-- Dashboard with category-based navigation
+- 48 tools across 9 categories
+- Dashboard with collapsible, category-based navigation
 - Light and dark themes, with system preference detection
 - Local input persistence between visits
 - Export, import, and clear saved data
@@ -52,6 +52,9 @@ The application works as a static website and requires no backend.
 | Rule of 72 Estimator | Estimate doubling time or the rate needed to reach it | None |
 | Dollar-Cost Averaging Simulator | Simulate fixed investments across a user-entered price series | None |
 | Portfolio Allocation / Rebalancing Calculator | Manage holdings and calculate trades needed to reach target allocations | None |
+| ROI Calculator | Calculate gain/loss and return on investment, with an optional annualized rate | None |
+| NPV / IRR Calculator | Calculate net present value and internal rate of return for a cash flow series | None |
+| Bond Yield Calculator | Calculate current yield and approximate yield to maturity for a bond | None |
 
 ### Retirement
 
@@ -70,6 +73,7 @@ The application works as a static website and requires no backend.
 | Effective vs Marginal Rate Calculator | Compare effective and marginal tax rates using editable brackets | `global_data/tax-brackets/` |
 | Capital Gains Tax Estimator | Estimate tax using editable short- and long-term rates | `global_data/capital-gains-rates/` |
 | Payroll/Paycheck Calculator | Estimate gross-to-net pay with configurable deductions and pay frequencies | None |
+| Sales Tax / VAT Calculator | Add tax to an amount, or back tax out of a tax-inclusive total | None |
 
 ### Real Estate
 
@@ -89,6 +93,7 @@ The application works as a static website and requires no backend.
 | Invoice/Quote Generator | Create invoices and quotes with line items, tax, and print support | None |
 | Depreciation Calculator | Generate straight-line or declining-balance schedules | None |
 | Markup vs Margin Converter | Convert between markup and profit margin | None |
+| Payback Period Calculator | Calculate years to recover an investment, simple or discounted | None |
 
 ### Economics Reference
 
@@ -107,6 +112,7 @@ The application works as a static website and requires no backend.
 | Currency Formatter | Format currency using `Intl.NumberFormat` | None |
 | Number-to-Words Converter | Convert numbers into check-writing format | None |
 | Financial Ratio Glossary | Search common financial ratios, formulas, and descriptions | None |
+| Percentage Calculator | Calculate percent of a value, percent change, or the base value | None |
 
 ## Getting Started
 
@@ -187,6 +193,10 @@ The application separates interface code from calculation logic.
 
 Complex tools use custom components when they need editable lists, tables, presets, or search interfaces.
 
+### Navigation
+
+The sidebar groups tools by category using a collapsible (`<details>`/`<summary>`) element per category, so the list stays short with 9 categories and 48 tools. Navigating to a tool automatically expands its category.
+
 ### Shared Tool View
 
 Simple calculators can use:
@@ -230,6 +240,14 @@ Keep calculation logic independent of the DOM wherever possible.
 - Import merges data from a previously exported file.
 - Clear removes the application's saved data after confirmation.
 
+## Running Tests
+
+```bash
+node --test
+```
+
+Tests cover every calculation module in `js/tools/` and run in plain Node.js (18+), with no browser or server required.
+
 ## Browser Support
 
 Designed for current versions of Chrome, Firefox, Safari, and Edge with ES module support.
@@ -244,6 +262,7 @@ Clipboard functionality requires a secure context, such as HTTPS or localhost.
 - Only the US income tax brackets were checked against current reporting when the data was prepared. Other regional figures and datasets are representative approximations or illustrative values.
 - Always verify tax, pension, and economic data against authoritative sources before relying on it. Loaded presets are editable starting points, not definitive answers.
 - The Social Security / Pension Benefit Estimator models the US Social Security PIA formula. Its parameters are editable, but it does not automatically represent other countries' pension systems.
+- The IRR solver uses bisection over a fixed range (-99.99% to 1000%) and reports when no IRR exists in that range (e.g. a cash flow series with no sign change).
 - The Exchange Rate Converter uses manual rates or a static snapshot. Its API key field is a placeholder; live exchange-rate retrieval is not implemented.
 - The Invoice/Quote Generator uses the browser's native print dialog. A dedicated print stylesheet is not currently included.
 - No library-backed tools are currently included, so `vendor/` contains no installed libraries.

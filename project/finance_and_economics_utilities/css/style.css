@@ -89,7 +89,27 @@ body {
   overflow-y: auto;
 }
 
-.sidebar h3 { font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); margin: var(--space-3) 0 var(--space-1); }
+.nav-group { margin-top: var(--space-2); }
+.nav-group summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.nav-group summary::-webkit-details-marker { display: none; }
+.nav-group summary::before {
+  content: "\25B8";
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+.nav-group[open] summary::before { transform: rotate(90deg); }
+.nav-group summary:hover { background: var(--surface-alt); }
 .sidebar ul { list-style: none; margin: 0; padding: 0; }
 .sidebar a {
   display: block;

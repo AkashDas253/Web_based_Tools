@@ -128,6 +128,27 @@ export const registry = [
     summary: "What to buy or sell to hit target allocation percentages.",
     component: () => import("./components/portfolio-allocation-calculator.js"),
   },
+  {
+    id: "roi-calculator",
+    title: "ROI Calculator",
+    group: "Investing",
+    summary: "Return on investment from amount invested and final value.",
+    component: () => import("./components/roi-calculator.js"),
+  },
+  {
+    id: "npv-irr-calculator",
+    title: "NPV / IRR Calculator",
+    group: "Investing",
+    summary: "Net present value and internal rate of return on a cash flow series.",
+    component: () => import("./components/npv-irr-calculator.js"),
+  },
+  {
+    id: "bond-yield-calculator",
+    title: "Bond Yield Calculator",
+    group: "Investing",
+    summary: "Current yield and approximate yield to maturity for a bond.",
+    component: () => import("./components/bond-yield-calculator.js"),
+  },
 
   // --- Retirement ---
   {
@@ -187,6 +208,13 @@ export const registry = [
     group: "Taxes",
     summary: "Gross-to-net pay with configurable deductions.",
     component: () => import("./components/payroll-paycheck-calculator.js"),
+  },
+  {
+    id: "sales-tax-calculator",
+    title: "Sales Tax / VAT Calculator",
+    group: "Taxes",
+    summary: "Add tax to an amount, or back tax out of a tax-inclusive total.",
+    component: () => import("./components/sales-tax-calculator.js"),
   },
 
   // --- Real Estate ---
@@ -255,6 +283,13 @@ export const registry = [
     summary: "Converts between markup-on-cost and margin-on-price.",
     component: () => import("./components/markup-margin-converter.js"),
   },
+  {
+    id: "payback-period-calculator",
+    title: "Payback Period Calculator",
+    group: "Business & Accounting",
+    summary: "Years to recover an investment, simple or discounted.",
+    component: () => import("./components/payback-period-calculator.js"),
+  },
 
   // --- Economics Reference ---
   {
@@ -314,6 +349,13 @@ export const registry = [
     group: "Formatting / Reference",
     summary: "Searchable reference of common financial ratios and formulas.",
     component: () => import("./components/financial-ratio-glossary.js"),
+  },
+  {
+    id: "percentage-calculator",
+    title: "Percentage Calculator",
+    group: "Formatting / Reference",
+    summary: "Percent of a value, percent change, or finding the base value.",
+    component: () => import("./components/percentage-calculator.js"),
   },
 ];
 
